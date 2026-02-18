@@ -1,0 +1,87 @@
+[0.021s] Invoking command in '/home/vincent/ros2_ws_epstein/build/spy_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/vincent/ros2_ws_epstein/src/spy_cpp -DCMAKE_INSTALL_PREFIX=/home/vincent/ros2_ws_epstein/install/spy_cpp
+[0.281s] -- The C compiler identification is GNU 11.4.0
+[0.606s] -- The CXX compiler identification is GNU 11.4.0
+[0.626s] -- Detecting C compiler ABI info
+[0.773s] -- Detecting C compiler ABI info - done
+[0.781s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.782s] -- Detecting C compile features
+[0.783s] -- Detecting C compile features - done
+[0.788s] -- Detecting CXX compiler ABI info
+[0.951s] -- Detecting CXX compiler ABI info - done
+[0.958s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.958s] -- Detecting CXX compile features
+[0.959s] -- Detecting CXX compile features - done
+[0.967s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.170s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.283s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[1.322s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.325s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.332s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.345s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.361s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.401s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.404s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.546s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.572s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.614s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.622s] -- Looking for pthread.h
+[1.757s] -- Looking for pthread.h - found
+[1.758s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.911s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.913s] -- Found Threads: TRUE  
+[1.965s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[1.975s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.069s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.069s] -- Configured cppcheck include dirs: 
+[2.069s] -- Configured cppcheck exclude dirs and/or files: 
+[2.070s] -- Added test 'lint_cmake' to check CMake code style
+[2.072s] -- Added test 'uncrustify' to check C / C++ code style
+[2.072s] -- Configured uncrustify additional arguments: 
+[2.073s] -- Added test 'xmllint' to check XML markup files
+[2.075s] -- Configuring done
+[2.094s] -- Generating done
+[2.105s] -- Build files have been written to: /home/vincent/ros2_ws_epstein/build/spy_cpp
+[2.119s] Invoked command in '/home/vincent/ros2_ws_epstein/build/spy_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/vincent/ros2_ws_epstein/src/spy_cpp -DCMAKE_INSTALL_PREFIX=/home/vincent/ros2_ws_epstein/install/spy_cpp
+[2.121s] Invoking command in '/home/vincent/ros2_ws_epstein/build/spy_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/vincent/ros2_ws_epstein/build/spy_cpp -- -j20 -l20
+[2.225s] [ 16%] [32mBuilding CXX object CMakeFiles/spyPub.dir/src/spyPub.cpp.o[0m
+[2.226s] [ 33%] [32mBuilding CXX object CMakeFiles/nfService.dir/src/nfService.cpp.o[0m
+[2.227s] [ 50%] [32mBuilding CXX object CMakeFiles/spySub.dir/src/spySub.cpp.o[0m
+[7.257s] [01m[K/home/vincent/ros2_ws_epstein/src/spy_cpp/src/nfService.cpp:[m[K In member function ‘[01m[Kvoid nfService::callback(std::shared_ptr<std_srvs::srv::Trigger_Request_<std::allocator<void> > >, std::shared_ptr<std_srvs::srv::Trigger_Response_<std::allocator<void> > >)[m[K’:
+[7.257s] [01m[K/home/vincent/ros2_ws_epstein/src/spy_cpp/src/nfService.cpp:13:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kreq[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[7.257s]    13 |         void callback([01;35m[Kstd::shared_ptr<std_srvs::srv::Trigger::Request>req[m[K,std::shared_ptr<std_srvs::srv::Trigger::Response>res)
+[7.257s]       |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[7.279s] [01m[K/home/vincent/ros2_ws_epstein/src/spy_cpp/src/spySub.cpp:[m[K In member function ‘[01m[Kvoid spySub::callback(std_msgs::msg::Int64_<std::allocator<void> >::SharedPtr)[m[K’:
+[7.279s] [01m[K/home/vincent/ros2_ws_epstein/src/spy_cpp/src/spySub.cpp:21:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::__cxx11::basic_string<char>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[7.279s]    21 |             for(int i=0;[01;35m[Ki<s.length()/2[m[K;i++){
+[7.279s]       |                         [01;35m[K~^~~~~~~~~~~~~[m[K
+[9.087s] [ 66%] [32m[1mLinking CXX executable nfService[0m
+[9.399s] [ 66%] Built target nfService
+[10.228s] [ 83%] [32m[1mLinking CXX executable spyPub[0m
+[11.551s] [ 83%] Built target spyPub
+[30.275s] [100%] [32m[1mLinking CXX executable spySub[0m
+[30.652s] [100%] Built target spySub
+[30.677s] Invoked command in '/home/vincent/ros2_ws_epstein/build/spy_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/vincent/ros2_ws_epstein/build/spy_cpp -- -j20 -l20
+[30.703s] Invoking command in '/home/vincent/ros2_ws_epstein/build/spy_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/vincent/ros2_ws_epstein/build/spy_cpp
+[30.713s] -- Install configuration: ""
+[30.713s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/spyPub
+[30.713s] -- Set runtime path of "/home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/spyPub" to ""
+[30.714s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/spySub
+[30.717s] -- Set runtime path of "/home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/spySub" to ""
+[30.717s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/nfService
+[30.718s] -- Set runtime path of "/home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/nfService" to ""
+[30.718s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/ament_index/resource_index/package_run_dependencies/spy_cpp
+[30.719s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/ament_index/resource_index/parent_prefix_path/spy_cpp
+[30.719s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/environment/ament_prefix_path.sh
+[30.720s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/environment/ament_prefix_path.dsv
+[30.720s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/environment/path.sh
+[30.720s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/environment/path.dsv
+[30.720s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/local_setup.bash
+[30.720s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/local_setup.sh
+[30.720s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/local_setup.zsh
+[30.721s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/local_setup.dsv
+[30.721s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/package.dsv
+[30.721s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/ament_index/resource_index/packages/spy_cpp
+[30.721s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/cmake/spy_cppConfig.cmake
+[30.721s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/cmake/spy_cppConfig-version.cmake
+[30.722s] -- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/package.xml
+[30.726s] Invoked command in '/home/vincent/ros2_ws_epstein/build/spy_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/vincent/ros2_ws_epstein/build/spy_cpp

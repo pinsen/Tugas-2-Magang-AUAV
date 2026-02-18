@@ -1,0 +1,12 @@
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/uninstall.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/spy_cpp_uninstall.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/spyPub.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/spySub.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/nfService.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/test.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/edit_cache.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/rebuild_cache.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/list_install_components.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/install.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/install/local.dir
+/home/vincent/ros2_ws_epstein/build/spy_cpp/CMakeFiles/install/strip.dir

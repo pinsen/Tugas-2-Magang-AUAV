@@ -1,0 +1,8 @@
+source;share/spy_cpp/hook/cmake_prefix_path.ps1
+source;share/spy_cpp/hook/cmake_prefix_path.dsv
+source;share/spy_cpp/hook/cmake_prefix_path.sh
+source;share/spy_cpp/local_setup.bash
+source;share/spy_cpp/local_setup.dsv
+source;share/spy_cpp/local_setup.ps1
+source;share/spy_cpp/local_setup.sh
+source;share/spy_cpp/local_setup.zsh

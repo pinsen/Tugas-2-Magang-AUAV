@@ -1,0 +1,352 @@
+[0.000000] (-) TimerEvent: {}
+[0.001244] (spy_cpp) JobQueued: {'identifier': 'spy_cpp', 'dependencies': OrderedDict()}
+[0.001343] (spy_cpp) JobStarted: {'identifier': 'spy_cpp'}
+[0.016086] (spy_cpp) JobProgress: {'identifier': 'spy_cpp', 'progress': 'cmake'}
+[0.020184] (spy_cpp) Command: {'cmd': ['/usr/bin/cmake', '/home/vincent/ros2_ws_epstein/src/spy_cpp', '-DCMAKE_INSTALL_PREFIX=/home/vincent/ros2_ws_epstein/install/spy_cpp'], 'cwd': '/home/vincent/ros2_ws_epstein/build/spy_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'vincent'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/vincent'), ('OLDPWD', '/home/vincent/ros2_ws_epstein/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '2341'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'vincent'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'vincent'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/vincent:@/tmp/.ICE-unix/2318,unix/vincent:/tmp/.ICE-unix/2318'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/02a9aa2f_a888_4433_b263_04882a22d0db'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.K442K3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install/spy_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/vincent/ros2_ws_epstein/build/spy_cpp'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install/spy_cpp:/opt/ros/humble')]), 'shell': False}
+[0.102516] (-) TimerEvent: {}
+[0.203898] (-) TimerEvent: {}
+[0.282245] (spy_cpp) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.304930] (-) TimerEvent: {}
+[0.405395] (-) TimerEvent: {}
+[0.518779] (-) TimerEvent: {}
+[0.606622] (spy_cpp) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.620070] (-) TimerEvent: {}
+[0.626762] (spy_cpp) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.720366] (-) TimerEvent: {}
+[0.774419] (spy_cpp) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.782383] (spy_cpp) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.783324] (spy_cpp) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.784097] (spy_cpp) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.789282] (spy_cpp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.821046] (-) TimerEvent: {}
+[0.929002] (-) TimerEvent: {}
+[0.951900] (spy_cpp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.959039] (spy_cpp) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.959335] (spy_cpp) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.960126] (spy_cpp) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.968487] (spy_cpp) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.032218] (-) TimerEvent: {}
+[1.133923] (-) TimerEvent: {}
+[1.170913] (spy_cpp) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.265877] (-) TimerEvent: {}
+[1.284289] (spy_cpp) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.322830] (spy_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.325571] (spy_cpp) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.333465] (spy_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.346547] (spy_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.361869] (spy_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.367474] (-) TimerEvent: {}
+[1.402444] (spy_cpp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.405511] (spy_cpp) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.468162] (-) TimerEvent: {}
+[1.546870] (spy_cpp) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.572935] (spy_cpp) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.573094] (-) TimerEvent: {}
+[1.615071] (spy_cpp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.622644] (spy_cpp) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.675019] (-) TimerEvent: {}
+[1.758119] (spy_cpp) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.758919] (spy_cpp) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.776049] (-) TimerEvent: {}
+[1.877334] (-) TimerEvent: {}
+[1.912346] (spy_cpp) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.913909] (spy_cpp) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.966186] (spy_cpp) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[1.976580] (spy_cpp) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.977628] (-) TimerEvent: {}
+[2.070298] (spy_cpp) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.070478] (spy_cpp) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.070522] (spy_cpp) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.071228] (spy_cpp) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.073180] (spy_cpp) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.073334] (spy_cpp) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.074574] (spy_cpp) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.076327] (spy_cpp) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.078845] (-) TimerEvent: {}
+[2.095480] (spy_cpp) StdoutLine: {'line': b'-- Generating done\n'}
+[2.106547] (spy_cpp) StdoutLine: {'line': b'-- Build files have been written to: /home/vincent/ros2_ws_epstein/build/spy_cpp\n'}
+[2.119998] (spy_cpp) CommandEnded: {'returncode': 0}
+[2.120752] (spy_cpp) JobProgress: {'identifier': 'spy_cpp', 'progress': 'build'}
+[2.120984] (spy_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/vincent/ros2_ws_epstein/build/spy_cpp', '--', '-j20', '-l20'], 'cwd': '/home/vincent/ros2_ws_epstein/build/spy_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'vincent'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/vincent'), ('OLDPWD', '/home/vincent/ros2_ws_epstein/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '2341'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'vincent'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'vincent'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/vincent:@/tmp/.ICE-unix/2318,unix/vincent:/tmp/.ICE-unix/2318'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/02a9aa2f_a888_4433_b263_04882a22d0db'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.K442K3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install/spy_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/vincent/ros2_ws_epstein/build/spy_cpp'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install/spy_cpp:/opt/ros/humble')]), 'shell': False}
+[2.179823] (-) TimerEvent: {}
+[2.225941] (spy_cpp) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/spyPub.dir/src/spyPub.cpp.o\x1b[0m\n'}
+[2.227579] (spy_cpp) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/nfService.dir/src/nfService.cpp.o\x1b[0m\n'}
+[2.227945] (spy_cpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/spySub.dir/src/spySub.cpp.o\x1b[0m\n'}
+[2.284253] (-) TimerEvent: {}
+[2.387494] (-) TimerEvent: {}
+[2.492115] (-) TimerEvent: {}
+[2.597225] (-) TimerEvent: {}
+[2.699896] (-) TimerEvent: {}
+[2.802166] (-) TimerEvent: {}
+[2.907360] (-) TimerEvent: {}
+[3.008165] (-) TimerEvent: {}
+[3.118570] (-) TimerEvent: {}
+[3.221462] (-) TimerEvent: {}
+[3.325455] (-) TimerEvent: {}
+[3.426991] (-) TimerEvent: {}
+[3.552496] (-) TimerEvent: {}
+[3.662178] (-) TimerEvent: {}
+[3.766972] (-) TimerEvent: {}
+[3.877431] (-) TimerEvent: {}
+[4.010051] (-) TimerEvent: {}
+[4.111498] (-) TimerEvent: {}
+[4.216192] (-) TimerEvent: {}
+[4.316976] (-) TimerEvent: {}
+[4.418239] (-) TimerEvent: {}
+[4.520148] (-) TimerEvent: {}
+[4.621779] (-) TimerEvent: {}
+[4.726088] (-) TimerEvent: {}
+[4.826506] (-) TimerEvent: {}
+[4.933167] (-) TimerEvent: {}
+[5.034662] (-) TimerEvent: {}
+[5.140290] (-) TimerEvent: {}
+[5.248410] (-) TimerEvent: {}
+[5.362538] (-) TimerEvent: {}
+[5.466874] (-) TimerEvent: {}
+[5.568700] (-) TimerEvent: {}
+[5.669354] (-) TimerEvent: {}
+[5.772380] (-) TimerEvent: {}
+[5.876864] (-) TimerEvent: {}
+[5.981156] (-) TimerEvent: {}
+[6.084272] (-) TimerEvent: {}
+[6.185476] (-) TimerEvent: {}
+[6.288990] (-) TimerEvent: {}
+[6.394122] (-) TimerEvent: {}
+[6.497234] (-) TimerEvent: {}
+[6.603181] (-) TimerEvent: {}
+[6.705374] (-) TimerEvent: {}
+[6.806661] (-) TimerEvent: {}
+[6.911323] (-) TimerEvent: {}
+[7.014470] (-) TimerEvent: {}
+[7.118491] (-) TimerEvent: {}
+[7.221248] (-) TimerEvent: {}
+[7.258174] (spy_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/vincent/ros2_ws_epstein/src/spy_cpp/src/nfService.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid nfService::callback(std::shared_ptr<std_srvs::srv::Trigger_Request_<std::allocator<void> > >, std::shared_ptr<std_srvs::srv::Trigger_Response_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.258390] (spy_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/vincent/ros2_ws_epstein/src/spy_cpp/src/nfService.cpp:13:71:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kreq\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.258445] (spy_cpp) StderrLine: {'line': b'   13 |         void callback(\x1b[01;35m\x1b[Kstd::shared_ptr<std_srvs::srv::Trigger::Request>req\x1b[m\x1b[K,std::shared_ptr<std_srvs::srv::Trigger::Response>res)\n'}
+[7.258485] (spy_cpp) StderrLine: {'line': b'      |                       \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[7.279499] (spy_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/vincent/ros2_ws_epstein/src/spy_cpp/src/spySub.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid spySub::callback(std_msgs::msg::Int64_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[7.279909] (spy_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/vincent/ros2_ws_epstein/src/spy_cpp/src/spySub.cpp:21:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_string<char>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[7.279970] (spy_cpp) StderrLine: {'line': b'   21 |             for(int i=0;\x1b[01;35m\x1b[Ki<s.length()/2\x1b[m\x1b[K;i++){\n'}
+[7.280023] (spy_cpp) StderrLine: {'line': b'      |                         \x1b[01;35m\x1b[K~^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[7.321961] (-) TimerEvent: {}
+[7.424342] (-) TimerEvent: {}
+[7.532576] (-) TimerEvent: {}
+[7.636996] (-) TimerEvent: {}
+[7.739504] (-) TimerEvent: {}
+[7.842539] (-) TimerEvent: {}
+[7.945079] (-) TimerEvent: {}
+[8.047393] (-) TimerEvent: {}
+[8.153030] (-) TimerEvent: {}
+[8.255010] (-) TimerEvent: {}
+[8.356077] (-) TimerEvent: {}
+[8.464393] (-) TimerEvent: {}
+[8.570518] (-) TimerEvent: {}
+[8.679065] (-) TimerEvent: {}
+[8.779952] (-) TimerEvent: {}
+[8.882962] (-) TimerEvent: {}
+[8.985814] (-) TimerEvent: {}
+[9.087344] (-) TimerEvent: {}
+[9.088316] (spy_cpp) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX executable nfService\x1b[0m\n'}
+[9.189180] (-) TimerEvent: {}
+[9.291830] (-) TimerEvent: {}
+[9.394036] (-) TimerEvent: {}
+[9.400612] (spy_cpp) StdoutLine: {'line': b'[ 66%] Built target nfService\n'}
+[9.495680] (-) TimerEvent: {}
+[9.597062] (-) TimerEvent: {}
+[9.705318] (-) TimerEvent: {}
+[9.815900] (-) TimerEvent: {}
+[9.924425] (-) TimerEvent: {}
+[10.034019] (-) TimerEvent: {}
+[10.140978] (-) TimerEvent: {}
+[10.228083] (spy_cpp) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable spyPub\x1b[0m\n'}
+[10.247256] (-) TimerEvent: {}
+[10.356554] (-) TimerEvent: {}
+[10.479954] (-) TimerEvent: {}
+[10.597971] (-) TimerEvent: {}
+[10.707424] (-) TimerEvent: {}
+[10.811656] (-) TimerEvent: {}
+[10.914605] (-) TimerEvent: {}
+[11.019101] (-) TimerEvent: {}
+[11.124092] (-) TimerEvent: {}
+[11.225688] (-) TimerEvent: {}
+[11.326684] (-) TimerEvent: {}
+[11.430016] (-) TimerEvent: {}
+[11.535747] (-) TimerEvent: {}
+[11.552117] (spy_cpp) StdoutLine: {'line': b'[ 83%] Built target spyPub\n'}
+[11.637070] (-) TimerEvent: {}
+[11.752643] (-) TimerEvent: {}
+[11.863242] (-) TimerEvent: {}
+[11.996673] (-) TimerEvent: {}
+[12.103535] (-) TimerEvent: {}
+[12.225344] (-) TimerEvent: {}
+[12.409761] (-) TimerEvent: {}
+[12.541914] (-) TimerEvent: {}
+[12.647288] (-) TimerEvent: {}
+[12.759409] (-) TimerEvent: {}
+[12.893603] (-) TimerEvent: {}
+[13.011255] (-) TimerEvent: {}
+[13.151393] (-) TimerEvent: {}
+[13.281013] (-) TimerEvent: {}
+[13.398138] (-) TimerEvent: {}
+[13.514212] (-) TimerEvent: {}
+[13.642380] (-) TimerEvent: {}
+[13.756564] (-) TimerEvent: {}
+[13.863129] (-) TimerEvent: {}
+[13.965639] (-) TimerEvent: {}
+[14.074626] (-) TimerEvent: {}
+[14.216605] (-) TimerEvent: {}
+[14.341011] (-) TimerEvent: {}
+[14.514707] (-) TimerEvent: {}
+[14.653497] (-) TimerEvent: {}
+[14.805860] (-) TimerEvent: {}
+[14.931968] (-) TimerEvent: {}
+[15.077989] (-) TimerEvent: {}
+[15.194731] (-) TimerEvent: {}
+[15.363473] (-) TimerEvent: {}
+[15.472926] (-) TimerEvent: {}
+[15.608235] (-) TimerEvent: {}
+[15.725765] (-) TimerEvent: {}
+[15.836110] (-) TimerEvent: {}
+[15.949109] (-) TimerEvent: {}
+[16.085812] (-) TimerEvent: {}
+[16.203041] (-) TimerEvent: {}
+[16.316221] (-) TimerEvent: {}
+[16.472833] (-) TimerEvent: {}
+[16.581910] (-) TimerEvent: {}
+[16.723413] (-) TimerEvent: {}
+[16.853909] (-) TimerEvent: {}
+[16.973830] (-) TimerEvent: {}
+[17.084583] (-) TimerEvent: {}
+[17.284550] (-) TimerEvent: {}
+[17.457317] (-) TimerEvent: {}
+[17.569684] (-) TimerEvent: {}
+[17.729712] (-) TimerEvent: {}
+[17.844060] (-) TimerEvent: {}
+[17.953171] (-) TimerEvent: {}
+[18.063583] (-) TimerEvent: {}
+[18.174291] (-) TimerEvent: {}
+[18.324331] (-) TimerEvent: {}
+[18.452343] (-) TimerEvent: {}
+[18.613872] (-) TimerEvent: {}
+[18.765035] (-) TimerEvent: {}
+[18.874357] (-) TimerEvent: {}
+[18.991819] (-) TimerEvent: {}
+[19.136392] (-) TimerEvent: {}
+[19.257581] (-) TimerEvent: {}
+[19.385153] (-) TimerEvent: {}
+[19.521706] (-) TimerEvent: {}
+[19.651859] (-) TimerEvent: {}
+[19.788679] (-) TimerEvent: {}
+[19.898634] (-) TimerEvent: {}
+[20.015156] (-) TimerEvent: {}
+[20.133774] (-) TimerEvent: {}
+[20.259666] (-) TimerEvent: {}
+[20.397575] (-) TimerEvent: {}
+[20.530278] (-) TimerEvent: {}
+[20.653480] (-) TimerEvent: {}
+[20.778502] (-) TimerEvent: {}
+[20.929661] (-) TimerEvent: {}
+[21.067365] (-) TimerEvent: {}
+[21.180677] (-) TimerEvent: {}
+[21.313607] (-) TimerEvent: {}
+[21.430917] (-) TimerEvent: {}
+[21.563466] (-) TimerEvent: {}
+[21.703140] (-) TimerEvent: {}
+[21.847230] (-) TimerEvent: {}
+[21.962461] (-) TimerEvent: {}
+[22.113704] (-) TimerEvent: {}
+[22.218339] (-) TimerEvent: {}
+[22.367858] (-) TimerEvent: {}
+[22.482364] (-) TimerEvent: {}
+[22.594239] (-) TimerEvent: {}
+[22.733971] (-) TimerEvent: {}
+[22.957643] (-) TimerEvent: {}
+[23.068772] (-) TimerEvent: {}
+[23.298010] (-) TimerEvent: {}
+[23.410363] (-) TimerEvent: {}
+[23.559136] (-) TimerEvent: {}
+[23.749096] (-) TimerEvent: {}
+[23.909478] (-) TimerEvent: {}
+[24.050371] (-) TimerEvent: {}
+[24.183330] (-) TimerEvent: {}
+[24.290558] (-) TimerEvent: {}
+[24.415615] (-) TimerEvent: {}
+[24.527107] (-) TimerEvent: {}
+[24.675428] (-) TimerEvent: {}
+[24.799937] (-) TimerEvent: {}
+[24.988968] (-) TimerEvent: {}
+[25.142668] (-) TimerEvent: {}
+[25.285371] (-) TimerEvent: {}
+[25.395349] (-) TimerEvent: {}
+[25.514274] (-) TimerEvent: {}
+[25.658115] (-) TimerEvent: {}
+[25.807815] (-) TimerEvent: {}
+[25.959321] (-) TimerEvent: {}
+[26.062889] (-) TimerEvent: {}
+[26.169027] (-) TimerEvent: {}
+[26.297751] (-) TimerEvent: {}
+[26.402530] (-) TimerEvent: {}
+[26.513600] (-) TimerEvent: {}
+[26.619438] (-) TimerEvent: {}
+[26.729673] (-) TimerEvent: {}
+[26.880457] (-) TimerEvent: {}
+[26.996276] (-) TimerEvent: {}
+[27.126881] (-) TimerEvent: {}
+[27.305513] (-) TimerEvent: {}
+[27.407216] (-) TimerEvent: {}
+[27.539913] (-) TimerEvent: {}
+[27.645416] (-) TimerEvent: {}
+[27.747712] (-) TimerEvent: {}
+[27.849151] (-) TimerEvent: {}
+[27.959171] (-) TimerEvent: {}
+[28.071249] (-) TimerEvent: {}
+[28.199728] (-) TimerEvent: {}
+[28.415166] (-) TimerEvent: {}
+[28.540638] (-) TimerEvent: {}
+[28.655770] (-) TimerEvent: {}
+[28.834575] (-) TimerEvent: {}
+[28.935343] (-) TimerEvent: {}
+[29.037024] (-) TimerEvent: {}
+[29.170166] (-) TimerEvent: {}
+[29.279072] (-) TimerEvent: {}
+[29.416583] (-) TimerEvent: {}
+[29.569252] (-) TimerEvent: {}
+[29.670767] (-) TimerEvent: {}
+[29.794250] (-) TimerEvent: {}
+[29.987108] (-) TimerEvent: {}
+[30.088484] (-) TimerEvent: {}
+[30.246211] (-) TimerEvent: {}
+[30.275898] (spy_cpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable spySub\x1b[0m\n'}
+[30.365735] (-) TimerEvent: {}
+[30.467885] (-) TimerEvent: {}
+[30.596522] (-) TimerEvent: {}
+[30.653400] (spy_cpp) StdoutLine: {'line': b'[100%] Built target spySub\n'}
+[30.677989] (spy_cpp) CommandEnded: {'returncode': 0}
+[30.690258] (spy_cpp) JobProgress: {'identifier': 'spy_cpp', 'progress': 'install'}
+[30.696653] (-) TimerEvent: {}
+[30.704114] (spy_cpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/vincent/ros2_ws_epstein/build/spy_cpp'], 'cwd': '/home/vincent/ros2_ws_epstein/build/spy_cpp', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'vincent'), ('LC_TIME', 'id_ID.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/vincent'), ('OLDPWD', '/home/vincent/ros2_ws_epstein/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'id_ID.UTF-8'), ('SYSTEMD_EXEC_PID', '2341'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'vincent'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'vincent'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/vincent:@/tmp/.ICE-unix/2318,unix/vincent:/tmp/.ICE-unix/2318'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/02a9aa2f_a888_4433_b263_04882a22d0db'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.K442K3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.101'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install/spy_cpp:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/vincent/ros2_ws_epstein/build/spy_cpp'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/vincent/ros2_ws_epstein/install/spy_cpp:/opt/ros/humble')]), 'shell': False}
+[30.714358] (spy_cpp) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[30.714483] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/spyPub\n'}
+[30.714528] (spy_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/spyPub" to ""\n'}
+[30.714567] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/spySub\n'}
+[30.718425] (spy_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/spySub" to ""\n'}
+[30.718530] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/nfService\n'}
+[30.719041] (spy_cpp) StdoutLine: {'line': b'-- Set runtime path of "/home/vincent/ros2_ws_epstein/install/spy_cpp/lib/spy_cpp/nfService" to ""\n'}
+[30.719603] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/ament_index/resource_index/package_run_dependencies/spy_cpp\n'}
+[30.720129] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/ament_index/resource_index/parent_prefix_path/spy_cpp\n'}
+[30.720683] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/environment/ament_prefix_path.sh\n'}
+[30.721071] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/environment/ament_prefix_path.dsv\n'}
+[30.721226] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/environment/path.sh\n'}
+[30.721380] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/environment/path.dsv\n'}
+[30.721526] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/local_setup.bash\n'}
+[30.721582] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/local_setup.sh\n'}
+[30.721715] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/local_setup.zsh\n'}
+[30.721908] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/local_setup.dsv\n'}
+[30.721983] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/package.dsv\n'}
+[30.722280] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/ament_index/resource_index/packages/spy_cpp\n'}
+[30.722526] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/cmake/spy_cppConfig.cmake\n'}
+[30.722587] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/cmake/spy_cppConfig-version.cmake\n'}
+[30.723247] (spy_cpp) StdoutLine: {'line': b'-- Installing: /home/vincent/ros2_ws_epstein/install/spy_cpp/share/spy_cpp/package.xml\n'}
+[30.726466] (spy_cpp) CommandEnded: {'returncode': 0}
+[30.746085] (spy_cpp) JobEnded: {'identifier': 'spy_cpp', 'rc': 0}
+[30.746430] (-) EventReactorShutdown: {}

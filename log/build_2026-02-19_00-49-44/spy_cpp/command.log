@@ -1,0 +1,6 @@
+Invoking command in '/home/vincent/ros2_ws_epstein/build/spy_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/vincent/ros2_ws_epstein/src/spy_cpp -DCMAKE_INSTALL_PREFIX=/home/vincent/ros2_ws_epstein/install/spy_cpp
+Invoked command in '/home/vincent/ros2_ws_epstein/build/spy_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/vincent/ros2_ws_epstein/src/spy_cpp -DCMAKE_INSTALL_PREFIX=/home/vincent/ros2_ws_epstein/install/spy_cpp
+Invoking command in '/home/vincent/ros2_ws_epstein/build/spy_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/vincent/ros2_ws_epstein/build/spy_cpp -- -j20 -l20
+Invoked command in '/home/vincent/ros2_ws_epstein/build/spy_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/vincent/ros2_ws_epstein/build/spy_cpp -- -j20 -l20
+Invoking command in '/home/vincent/ros2_ws_epstein/build/spy_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/vincent/ros2_ws_epstein/build/spy_cpp
+Invoked command in '/home/vincent/ros2_ws_epstein/build/spy_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/vincent/ros2_ws_epstein/build/spy_cpp

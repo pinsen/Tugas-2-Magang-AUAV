@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0c085d905c7a31ffb78c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "spy_cpp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "nfService::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nfService-b2e57bc5335bee8ad471.json",
+					"name" : "nfService",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "spyPub::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-spyPub-92be3ea9a65f2664bfe1.json",
+					"name" : "spyPub",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "spySub::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-spySub-d6ce31ab85531338369b.json",
+					"name" : "spySub",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "spy_cpp_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-spy_cpp_uninstall-8ecf5e0bd9edf364b51f.json",
+					"name" : "spy_cpp_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-247c04333ac63cb90b97.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/vincent/ros2_ws_epstein/build/spy_cpp",
+		"source" : "/home/vincent/ros2_ws_epstein/src/spy_cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
